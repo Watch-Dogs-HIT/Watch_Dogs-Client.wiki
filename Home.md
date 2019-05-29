@@ -7,6 +7,40 @@ Watch_Dogs-Client 是一个基于Linux /proc文件系统基于Python实现的远
 项目地址 - [Watch_Dogs-Client](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client)    
 系统地址 - [Watch_Dogs](https://github.com/Watch-Dogs-HIT)    
 
+### 文件结构说明
+```
+├── LICENSE                                 
+├── logger.conf                             // 日志相关配置
+├── README.md                               // README
+├── requirements.txt                        // 依赖环境
+├── RunClient.sh                            // 监控&自动重启脚本
+├── setting.json                            // 配置文件
+├── setting.py                              // 静态配置
+├── Core                                    // 核心功能实现
+│   ├── __init__.py                         
+│   ├── prcess_exception.py                 // 进程异常
+│   ├── process_manage.py                   // 进程管理
+│   ├── process_monitor.py                  // 进程监控
+│   ├── sys_monitor.py                      // 系统监控
+├── Test                                    // 部分单元测试和测试代码
+│   ├── flask_async_demo
+│   │   ├── flask_monkey_patch.py
+│   │   ├── flask_threadpoolexecute.py
+│   │   ├── flask_thread.py
+│   │   └── __init__.py
+│   ├── __init__.py
+│   ├── just4test.py
+│   ├── test_data.dat
+│   ├── test_process_manage.py
+│   ├── test_process_monitor.py
+│   ├── test_sys_monitor.py
+│   └── xmlrpc_demo
+│       ├── __init__.py
+│       ├── xmlrpc_client.py
+│       └── xmlrpc_server.py
+└── Watch_Dogs-Client.py                    // 系统入口
+```
+
 ### 快速入门
 1. 环境配置   
 1. 启动
