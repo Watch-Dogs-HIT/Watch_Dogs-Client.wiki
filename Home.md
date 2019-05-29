@@ -8,23 +8,23 @@ Watch_Dogs-Client 是一个基于Linux /proc文件系统基于Python实现的远
 系统地址 - [Watch_Dogs](https://github.com/Watch-Dogs-HIT)    
 
 ### 快速入门
-1. 环境配置 
-2. 启动
-3. 快速启动脚本
-4. 异常处理 
+环境配置 
+启动
+快速启动脚本
+异常处理 
 
 ### 核心功能实现
-1. 系统监测 
-2. 进程监测
-3. 进程管理
-4. 来源验证, Web服务
+系统监测 
+进程监测
+进程管理
+来源验证, Web服务
 
-### API 文档
-1. API文档
+### API接口文档
+API接口文档
 
 ### 不足/改进
-1. 当前存在的问题 
-2. 或许可以做得更好的地方
+当前存在的问题 
+或许可以做得更好的地方
 
 ### 项目名称
 项目名称及LOGO来自于Ubisoft与2014年发布的动作冒险游戏 [Watch Dogs](https://www.ubisoft.com/en-us/game/watch-dogs/)
