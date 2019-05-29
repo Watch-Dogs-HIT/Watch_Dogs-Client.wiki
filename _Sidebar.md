@@ -1,4 +1,4 @@
-###[Home](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client/wiki)
+### [Home](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client/wiki)
 
 ## 快速入门
 
