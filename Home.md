@@ -42,10 +42,11 @@ Watch_Dogs-Client 是一个基于Linux /proc文件系统基于Python实现的远
 ```
 
 ### 快速入门
-1. 环境配置   
-1. 启动
-1. 快速启动脚本
-1. 异常处理 
+
+1. [环境配置](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
+1. [启动](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client/wiki/%E5%90%AF%E5%8A%A8)
+1. [快速部署脚本](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client/wiki/%E5%BF%AB%E9%80%9F%E9%83%A8%E7%BD%B2%E8%84%9A%E6%9C%AC)
+1. [异常处理](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client/wiki/%E5%BC%82%E5%B8%B8%E5%A4%84%E7%90%86)
 
 ### 核心功能实现
 1. 系统监测 
