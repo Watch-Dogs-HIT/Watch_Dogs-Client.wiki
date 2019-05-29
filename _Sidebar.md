@@ -6,7 +6,7 @@
   
 ### [启动](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client/wiki/%E5%90%AF%E5%8A%A8)
   
-### 快速启动脚本  
+### 一键部署脚本
   
 ### 异常处理   
 
