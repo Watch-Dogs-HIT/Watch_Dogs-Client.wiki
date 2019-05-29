@@ -1,6 +1,6 @@
 ## 快速入门
 
-环境配置   
+[环境配置](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client/wiki/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
   
 启动  
   
