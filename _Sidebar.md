@@ -16,7 +16,7 @@
   
 ### [进程监测](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client/wiki/%E8%BF%9B%E7%A8%8B%E7%9B%91%E6%B5%8B)  
   
-### [进程管理]() 
+### [进程管理](https://github.com/Watch-Dogs-HIT/Watch_Dogs-Client/wiki/%E8%BF%9B%E7%A8%8B%E7%AE%A1%E7%90%86) 
   
 ### [来源验证, Web服务]() 
   
